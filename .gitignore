@@ -1,7 +1,15 @@
 settings.json
 *Manifest.toml
 .DS_Store
+# Entornos virtuales Python
 .venv/
+venv/
+env/
+ENV/
+# Variables de entorno / secretos
+.env
+.env.*
+*.env
 __pycache__/
 .ipynb_checkpoints/
 # Artefactos temporales de la migración
