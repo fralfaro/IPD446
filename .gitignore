@@ -1,0 +1,16 @@
+settings.json
+*Manifest.toml
+.DS_Store
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# Artefactos temporales de la migración
+tools/_migration_stats.json
+tools/_exec_results.json
+# Libro (80 MB, con copyright) — no versionar en git
+RLbook2020trimmed.pdf
+*nvlib_julia.conf
+*.ptx
+*backup [0-9].jl
+*.bin
+*Zone.Identifier
